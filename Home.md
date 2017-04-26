@@ -4,4 +4,5 @@
   - to launch App on laravel
 - MySQL
 - Node.js v6
-
+## development
+Virtualbox+Vagrant+Homestead
