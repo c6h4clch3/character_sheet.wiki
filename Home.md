@@ -1,8 +1,8 @@
 # Welcome to the character_sheet wiki!
-## dependency or requirement
+## 依存
 - PHP 5.6~
   - to launch App on laravel
 - MySQL
-- Node.js v6
-## development
-Virtualbox+Vagrant+Homestead
+- (npm利用のために)Node.js v6
+## 開発環境
+Docker＋phpビルトインサーバ
